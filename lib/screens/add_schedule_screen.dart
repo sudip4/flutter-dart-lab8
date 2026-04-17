@@ -332,7 +332,7 @@ class _AddScheduleScreenState extends State<AddScheduleScreen> {
 
                 _buildSectionTitle('Mode'),
                 DropdownButtonFormField<String>(
-                  value: mode,
+                  initialValue: mode,
                   decoration: InputDecoration(
                     border: OutlineInputBorder(
                       borderRadius: BorderRadius.circular(14),
@@ -355,7 +355,7 @@ class _AddScheduleScreenState extends State<AddScheduleScreen> {
 
                 _buildSectionTitle('Alert Before'),
                 DropdownButtonFormField<int>(
-                  value: alertMinutes,
+                  initialValue: alertMinutes,
                   decoration: InputDecoration(
                     border: OutlineInputBorder(
                       borderRadius: BorderRadius.circular(14),
